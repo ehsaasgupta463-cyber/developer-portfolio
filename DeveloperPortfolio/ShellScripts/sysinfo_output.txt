@@ -1,0 +1,5 @@
+PLACEHOLDER - DO NOT SUBMIT THIS TEXT AS SCRIPT OUTPUT.
+
+Generate the real output after updating your roll number:
+
+    STUDENT_NAME="Raj Gupta" ROLL_NUMBER="YOUR_ROLL_NUMBER" ./ShellScripts/sysinfo.sh > ShellScripts/sysinfo_output.txt

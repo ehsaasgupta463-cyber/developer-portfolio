@@ -1,0 +1,11 @@
+PLACEHOLDER - DO NOT SUBMIT THIS TEXT AS COMMAND OUTPUT.
+
+From the repository root, run:
+
+    bash Tools/collect_linux_data.sh
+
+The script will replace this file with the actual output of:
+    ls -la ~
+    ps aux | head -10
+    df -h
+    free -h
